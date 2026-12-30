@@ -61,4 +61,4 @@ description: "7月12日、福井県敦賀市の筏でSLS。前日の情報をも
 
 底のレンジをしっかり通せば、SLSでもいろんな魚が狙えて楽しいです。また情報を仕入れて通いたいと思います。
 
-何か質問があればコメントやSNSで気軽に聞いてください！
+何か質問があれば[X](https://x.com/ZGcabmefjiy2jk1)や[Instagram](https://www.instagram.com/yuuma_fishing/)で気軽に聞いてください！

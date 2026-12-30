@@ -81,4 +81,4 @@ description: "8月2日、静岡サーフで朝の短時間釣行。2回連続ボ
 
 夏場は暑いので、水分補給をしっかりして無理のない範囲で楽しみましょう。
 
-何か質問があればコメントやSNSで気軽に聞いてください！
+何か質問があれば[X](https://x.com/ZGcabmefjiy2jk1)や[Instagram](https://www.instagram.com/yuuma_fishing/)で気軽に聞いてください！

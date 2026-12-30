@@ -99,4 +99,4 @@ description: "9月13日、三重県尾鷲市の筏へ初遠征。ソウダガツ
 
 次はもう少し大きなソウダや、青物のサイズアップを狙って、また尾鷲に通ってみたいと思います。
 
-何か質問があればコメントやSNSで気軽に聞いてください！
+何か質問があれば[X](https://x.com/ZGcabmefjiy2jk1)や[Instagram](https://www.instagram.com/yuuma_fishing/)で気軽に聞いてください！

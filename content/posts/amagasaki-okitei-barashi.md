@@ -117,4 +117,4 @@ description: "10月17日、前回ボウズだった尼崎の沖堤防へリベ�
 
 あとは掛けた魚をしっかり獲るだけ。次こそは、尼崎の沖堤防でサゴシを手にしたいと思います。
 
-何か質問があればコメントやSNSで気軽に聞いてください！
+何か質問があれば[X](https://x.com/ZGcabmefjiy2jk1)や[Instagram](https://www.instagram.com/yuuma_fishing/)で気軽に聞いてください！

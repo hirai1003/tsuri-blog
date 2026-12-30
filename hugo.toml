@@ -86,3 +86,12 @@ ID = "G-2EWZR8LS89"
     name = "プライバシーポリシー"
     url = "/privacy-policy/"
     weight = 70
+
+# タグ・カテゴリのページは検索エンジンの対象から外す（サイト内では使える）
+[[cascade]]
+  [cascade.params]
+    robotsNoIndex = true
+  [cascade.sitemap]
+    disable = true
+  [cascade._target]
+    kind = "{term,taxonomy}"

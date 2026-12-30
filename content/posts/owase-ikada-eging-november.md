@@ -125,4 +125,4 @@ SLSができない場面でも、エギングタックルを持っていけば�
 
 次は、SLSで青物も狙える配置の日に、また尾鷲の筏に来てみたいと思います。
 
-何か質問があればコメントやSNSで気軽に聞いてください！
+何か質問があれば[X](https://x.com/ZGcabmefjiy2jk1)や[Instagram](https://www.instagram.com/yuuma_fishing/)で気軽に聞いてください！

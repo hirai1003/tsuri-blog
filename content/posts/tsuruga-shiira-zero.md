@@ -88,4 +88,4 @@ description: "8月30日、先週シイラが50匹釣れた敦賀の筏へ再訪�
 
 同じ場所でも1週間で別の海になる。それが釣りの難しさであり、また通いたくなる理由なのかもしれません。
 
-何か質問があればコメントやSNSで気軽に聞いてください！
+何か質問があれば[X](https://x.com/ZGcabmefjiy2jk1)や[Instagram](https://www.instagram.com/yuuma_fishing/)で気軽に聞いてください！

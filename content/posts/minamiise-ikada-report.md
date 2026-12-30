@@ -111,4 +111,4 @@ description: "9月19日、三重県南伊勢町の筏で青物とイカの二本
 
 イカの実績があるエリアなので、SLSだけでなくエギングタックルも持ち込むのがおすすめです。筏という釣り場の魅力は[こちらの記事](/posts/tsuri-ikada/)でも紹介しています。
 
-何か質問があればコメントやSNSで気軽に聞いてください！
+何か質問があれば[X](https://x.com/ZGcabmefjiy2jk1)や[Instagram](https://www.instagram.com/yuuma_fishing/)で気軽に聞いてください！

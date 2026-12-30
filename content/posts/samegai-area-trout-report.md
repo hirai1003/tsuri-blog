@@ -129,4 +129,4 @@ description: "9月27日、滋賀県米原市の醒井養鱒場でエリアトラ
 
 誘ってくれた友人には感謝です。次は写真もちゃんと撮ってきます。
 
-何か質問があればコメントやSNSで気軽に聞いてください！
+何か質問があれば[X](https://x.com/ZGcabmefjiy2jk1)や[Instagram](https://www.instagram.com/yuuma_fishing/)で気軽に聞いてください！

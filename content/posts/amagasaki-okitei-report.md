@@ -122,4 +122,4 @@ SLSはPE0.6号にフロロ12lbと細い組み合わせなので、サゴシの�
 
 シーズンが本格化したら、また尼崎の沖堤防にリベンジしに行きたいと思います。
 
-何か質問があればコメントやSNSで気軽に聞いてください！
+何か質問があれば[X](https://x.com/ZGcabmefjiy2jk1)や[Instagram](https://www.instagram.com/yuuma_fishing/)で気軽に聞いてください！

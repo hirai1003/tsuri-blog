@@ -82,4 +82,4 @@ description: "7月25日、静岡・焼津サーフでの朝マズメ短時間釣
 
 釣果は残念でしたが、これも釣り。また情報を仕入れてリベンジしたいと思います。
 
-何か質問があればコメントやSNSで気軽に聞いてください！
+何か質問があれば[X](https://x.com/ZGcabmefjiy2jk1)や[Instagram](https://www.instagram.com/yuuma_fishing/)で気軽に聞いてください！

@@ -90,4 +90,4 @@ description: "8月23日、福井県敦賀市の筏でシイラ狙い。二人で
 
 次はサイズを狙ってリベンジしたいと思います。
 
-何か質問があればコメントやSNSで気軽に聞いてください！
+何か質問があれば[X](https://x.com/ZGcabmefjiy2jk1)や[Instagram](https://www.instagram.com/yuuma_fishing/)で気軽に聞いてください！

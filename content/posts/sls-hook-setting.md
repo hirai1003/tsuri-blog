@@ -107,4 +107,4 @@ description: "SLSのフックセッティングについて、自分がおすす
 | リアを足す場面 | 乗らないとき・タチウオ・サワラ |
 | サワラ系 | リアにブレードフックもおすすめ |
 
-何か質問があればコメントやSNSで気軽に聞いてください！
+何か質問があれば[X](https://x.com/ZGcabmefjiy2jk1)や[Instagram](https://www.instagram.com/yuuma_fishing/)で気軽に聞いてください！

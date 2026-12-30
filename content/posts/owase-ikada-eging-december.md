@@ -107,4 +107,4 @@ SLSタックルも持っていきましたが、今回も**筏の配置の関係
 
 次こそは、周りに負けないサイズのアオリイカを釣りたいと思います。
 
-何か質問があればコメントやSNSで気軽に聞いてください！
+何か質問があれば[X](https://x.com/ZGcabmefjiy2jk1)や[Instagram](https://www.instagram.com/yuuma_fishing/)で気軽に聞いてください！

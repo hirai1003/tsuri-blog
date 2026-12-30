@@ -90,4 +90,4 @@ description: "有名な釣り場は人が多すぎる…そう感じている人
 
 人の多さで釣りから足が遠のいているなら、一度釣り筏を試してみてください。きっと釣りの見方が変わると思います。
 
-何か質問があればコメントやSNSで気軽に聞いてください！
+何か質問があれば[X](https://x.com/ZGcabmefjiy2jk1)や[Instagram](https://www.instagram.com/yuuma_fishing/)で気軽に聞いてください！
